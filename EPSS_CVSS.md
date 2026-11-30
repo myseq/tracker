@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 3423 Total CVEs)
+### EPSS Priority Report (Top 25 of 3424 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -58,7 +58,7 @@ will be addressed in a separate patch.* | 84.84% | 99.80th | 9.8 |
 | CVE-2026-56291 | Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability | 81.42% | 99.75th | 9.8 |
 | CVE-2026-48939 | iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability | 91.20% | 99.88th | 9.8 |
 | CVE-2026-41089 | *Description: Stack-based buffer overflow in Windows Netlogon allows an unauthorized attacker to execute code over a network.* | 78.33% | 99.71th | 9.8 |
-| CVE-2026-16232 | Check Point SmartConsole Improper Authentication Vulnerability | 78.94% | 99.72th | 9.8 |
+| CVE-2026-16232 | Check Point SmartConsole Improper Authentication Vulnerability | 79.55% | 99.73th | 9.8 |
 | CVE-2026-133968 | Project MONAI MONAI Label Path Traversal Vulnerability | 62.75% | 99.41th | 9.8 |
 | CVE-2026-123158 | OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability | 89.63% | 99.86th | 8.1 |
 | CVE-2026-115560 | n/a | 86.58% | 99.83th | Error |
@@ -75,4 +75,4 @@ will be addressed in a separate patch.* | 84.84% | 99.80th | 9.8 |
 | CVE-2025-49113 | n/a | 72.80% | 99.61th | Error |
 | CVE-2025-47916 | n/a | 59.28% | 99.34th | Error |
 
-*Last update:* ***2026-11-29*** *(completed in 10.4805s)*
+*Last update:* ***2026-11-30*** *(completed in 14.6682s)*
