@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1808)
+## Latest 7 CISA KEV Entries (Total: 1810)
 
 
-*Last update:* ***2026-11-27*** *(added 3 CVE)* 
+*Last update:* ***2026-11-30*** *(added 2 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
+| CVE-2026-61500 | Rejetto | HTTP File Server (HFS) | 2026-11-30 | Unknown |
+| CVE-2026-125160 | TYPO3 | TYPO3 CMS | 2026-11-30 | Unknown |
 | CVE-2026-136716 | Drupal | Core | 2026-11-27 | Unknown |
 | CVE-2026-129243 | OSGeo | GeoServer | 2026-11-27 | Unknown |
 | CVE-2026-120705 | OSGeo | GeoServer | 2026-11-27 | Unknown |
 | CVE-2026-133323 | Mitel | MiCollab | 2026-11-25 | Unknown |
 | CVE-2026-133303 | Mitel | MiCollab | 2026-11-25 | Unknown |
-| CVE-2026-133311 | Mitel | MiCollab | 2026-11-25 | Unknown |
-| CVE-2026-133275 | Mitel | MiCollab | 2026-11-25 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Mon Nov 30 03:38:38 UTC 2026***
+> *Last check:* ***Tue Dec  1 11:06:33 UTC 2026***
 
 
 > [!TIP]
