@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 3430 Total CVEs)
+### EPSS Priority Report (Top 25 of 4173 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -49,34 +49,30 @@ tcp_v4_reqsk_destructor() as well.
 IPv6 is not affected by the first issue, because tcp_v6_syn_recv_sock()
 duplicates the options. tcp_v6_reqsk_destructor() has the same
 migration issue with ipv6_opt, which is only set by CALIPSO. This
-will be addressed in a separate patch.* | 84.84% | 99.80th | 9.8 |
-| CVE-2026-97229 | GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | 74.31% | 99.64th | 10.0 |
-| CVE-2026-93616 | Check Point Multiple Products Path Traversal Vulnerability | 91.61% | 99.88th | 9.8 |
-| CVE-2026-8037 | Progress LoadMaster Command Injection Vulnerability | 70.02% | 99.55th | 9.6 |
-| CVE-2026-72898 | Metabase SQL Injection Vulnerability | 98.21% | 99.95th | 10.0 |
-| CVE-2026-59310 | Broadcom VMware vCenter Path Traversal Vulnerability | 88.46% | 99.85th | 9.8 |
-| CVE-2026-56291 | Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability | 81.42% | 99.75th | 9.8 |
-| CVE-2026-48939 | iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability | 91.20% | 99.88th | 9.8 |
-| CVE-2026-41089 | *Description: Stack-based buffer overflow in Windows Netlogon allows an unauthorized attacker to execute code over a network.* | 78.33% | 99.71th | 9.8 |
-| CVE-2026-16232 | Check Point SmartConsole Improper Authentication Vulnerability | 79.55% | 99.73th | 9.8 |
-| CVE-2026-133968 | Project MONAI MONAI Label Path Traversal Vulnerability | 62.75% | 99.40th | 9.8 |
-| CVE-2026-123158 | OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability | 89.63% | 99.86th | 8.1 |
-| CVE-2026-115560 | *Description: Session serializer mismatch can lead to remote code execution.
+will be addressed in a separate patch.* | 86.66% | 99.74th | 9.8 |
+| CVE-2026-97229 | GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | 76.45% | 99.54th | 10.0 |
+| CVE-2026-93616 | Check Point Multiple Products Path Traversal Vulnerability | 91.61% | 99.81th | 9.8 |
+| CVE-2026-9198 | IBM Langflow Code Injection Vulnerability | 70.88% | 99.41th | 9.8 |
+| CVE-2026-9082 | Drupal Core SQL Injection Vulnerability | 90.77% | 99.80th | 9.8 |
+| CVE-2026-90436 | Apache Axis Unsafe Reflection Vulnerability | 60.22% | 99.16th | 9.8 |
+| CVE-2026-88772 | Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | 76.57% | 99.54th | 8.1 |
+| CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 83.04% | 99.68th | 9.8 |
+| CVE-2026-87902 | WordPress Core Remote File Inclusion Vulnerability | 95.77% | 99.87th | 8.1 |
+| CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.77th | 9.8 |
+| CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.89th | 10.0 |
+| CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 60.00% | 99.15th | 8.8 |
+| CVE-2026-83549 | SonicWall SMA1000 Appliances OS Command Injection Vulnerability | 63.10% | 99.22th | 7.8 |
+| CVE-2026-83548 | n/a | 76.47% | 99.54th | Error |
+| CVE-2026-82329 | n/a | 89.95% | 99.79th | Error |
+| CVE-2026-82078 | n/a | 63.05% | 99.22th | Error |
+| CVE-2026-81578 | n/a | 85.28% | 99.72th | Error |
+| CVE-2026-8037 | n/a | 99.61% | 99.95th | Error |
+| CVE-2026-76460 | n/a | 75.98% | 99.53th | Error |
+| CVE-2026-75650 | n/a | 99.59% | 99.94th | Error |
+| CVE-2026-73570 | n/a | 76.62% | 99.55th | Error |
+| CVE-2026-72898 | n/a | 99.09% | 99.93th | Error |
+| CVE-2026-71362 | n/a | 91.68% | 99.81th | Error |
+| CVE-2026-6875 | n/a | 78.46% | 99.59th | Error |
+| CVE-2026-64849 | n/a | 53.74% | 99.02th | Error |
 
-Session upload progress, when enabled, can store attacker-controlled data in a session key using the php_binary or php_serialize session serializer. If the same session is later read with the php serializer, because session.serialize_handler is changed at runtime or differs between applications sharing a session store, bytes inside the key can be passed to the unserializer. A remote attacker able to submit a multipart upload can inject objects, which may lead to code execution when the reading application contains a suitable gadget chain, or to session corruption or denial of service.
-
-This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.* | 86.58% | 99.82th | 0.0 |
-| CVE-2026-114938 | *Description: Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition.  Successful attacks of this vulnerability can result in takeover of Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Note: This vulnerability can only be exploited by supplying data to APIs in the specified Component without using Untrusted Java Web Start applications or Untrusted Java applets, such as through a web service. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).* | 72.54% | 99.60th | 8.1 |
-| CVE-2026-111497 | n/a | 99.99% | 99.99th | Error |
-| CVE-2026-110264 | n/a | 54.05% | 99.25th | Error |
-| CVE-2026-10520 | n/a | 61.05% | 99.37th | Error |
-| CVE-2026-105134 | n/a | 54.97% | 99.27th | Error |
-| CVE-2025-59528 | n/a | 53.57% | 99.24th | Error |
-| CVE-2025-5777 | n/a | 99.92% | 99.98th | Error |
-| CVE-2025-55182 | n/a | 53.81% | 99.24th | Error |
-| CVE-2025-53770 | n/a | 86.53% | 99.82th | Error |
-| CVE-2025-49132 | n/a | 58.49% | 99.32th | Error |
-| CVE-2025-49113 | RoundCube Webmail Deserialization of Untrusted Data Vulnerability | 72.80% | 99.61th | 9.9 |
-| CVE-2025-47916 | *Description: Invision Community 5.0.0 before 5.0.7 allows remote code execution via crafted template strings to themeeditor.php. The issue lies within the themeeditor controller (file: /applications/core/modules/front/system/themeeditor.php), where a protected method named customCss can be invoked by unauthenticated users. This method passes the value of the content parameter to the Theme::makeProcessFunction() method; hence it is evaluated by the template engine. Accordingly, this can be exploited by unauthenticated attackers to inject and execute arbitrary PHP code by providing crafted template strings.* | 59.28% | 99.34th | 10.0 |
-
-*Last update:* ***2026-12-01*** *(completed in 11.1793s)*
+*Last update:* ***2026-12-02*** *(completed in 11.2466s)*
