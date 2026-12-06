@@ -61,18 +61,18 @@ will be addressed in a separate patch.* | 86.66% | 99.74th | 9.8 |
 | CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.77th | 9.8 |
 | CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.89th | 10.0 |
 | CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 60.00% | 99.16th | 8.8 |
-| CVE-2026-83549 | n/a | 63.10% | 99.22th | Error |
-| CVE-2026-83548 | n/a | 76.47% | 99.54th | Error |
-| CVE-2026-82329 | n/a | 89.95% | 99.79th | Error |
-| CVE-2026-82078 | n/a | 63.05% | 99.22th | Error |
-| CVE-2026-81578 | n/a | 85.28% | 99.72th | Error |
-| CVE-2026-8037 | n/a | 99.61% | 99.95th | Error |
-| CVE-2026-76504 | n/a | 63.99% | 99.24th | Error |
-| CVE-2026-76460 | n/a | 75.98% | 99.53th | Error |
+| CVE-2026-83549 | SonicWall SMA1000 Appliances OS Command Injection Vulnerability | 63.10% | 99.22th | 7.8 |
+| CVE-2026-83548 | SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability | 76.47% | 99.54th | 10.0 |
+| CVE-2026-82329 | JFrog Artifactory Improper Authentication Vulnerability | 89.95% | 99.79th | 9.8 |
+| CVE-2026-82078 | PaperCut NG/MF Unsafe Reflection Vulnerability | 63.05% | 99.22th | 9.1 |
+| CVE-2026-81578 | PaperCut NG/MF Missing Authentication for Critical Function Vulnerability | 85.28% | 99.72th | 9.8 |
+| CVE-2026-8037 | Progress LoadMaster Command Injection Vulnerability | 99.61% | 99.95th | 9.6 |
+| CVE-2026-76504 | Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability | 63.99% | 99.24th | 9.8 |
+| CVE-2026-76460 | Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability | 75.98% | 99.53th | 10.0 |
 | CVE-2026-75650 | n/a | 99.59% | 99.95th | Error |
-| CVE-2026-73570 | n/a | 76.62% | 99.55th | Error |
+| CVE-2026-73570 | Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability | 76.62% | 99.55th | 8.9 |
 | CVE-2026-72898 | n/a | 99.09% | 99.93th | Error |
 | CVE-2026-71362 | n/a | 91.68% | 99.81th | Error |
 | CVE-2026-6875 | n/a | 78.46% | 99.59th | Error |
 
-*Last update:* ***2026-12-05*** *(completed in 13.3893s)*
+*Last update:* ***2026-12-06*** *(completed in 19.2848s)*
