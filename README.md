@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1814)
+## Latest 7 CISA KEV Entries (Total: 1815)
 
 
-*Last update:* ***2026-12-04*** *(added 3 CVE)* 
+*Last update:* ***2026-12-07*** *(added 1 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
+| CVE-2026-145693 | Microsoft | Exchange Server | 2026-12-07 | Unknown |
 | CVE-2026-80326 | Ping Identity | PingIDM | 2026-12-04 | Unknown |
 | CVE-2026-80325 | Ping Identity | PingIDM | 2026-12-04 | Unknown |
 | CVE-2026-139934 | Microsoft | Azure API Management (APIM) | 2026-12-04 | Unknown |
 | CVE-2026-87887 | Acronis | Acronis Backup | 2026-12-03 | Unknown |
 | CVE-2026-61500 | Rejetto | HTTP File Server (HFS) | 2026-11-30 | Unknown |
 | CVE-2026-125160 | TYPO3 | TYPO3 CMS | 2026-11-30 | Unknown |
-| CVE-2026-136716 | Drupal | Core | 2026-11-27 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Mon Dec  7 03:44:24 UTC 2026***
+> *Last check:* ***Tue Dec  8 07:49:35 UTC 2026***
 
 
 > [!TIP]
