@@ -5,7 +5,7 @@ This is the repo for daily tracking on CISA KEV.
 ## Latest 7 CISA KEV Entries (Total: 1815)
 
 
-*Last update:* ***2026-12-07*** *(added 1 CVE)* 
+*Last update:* ***2026-12-08*** *(added 0 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
@@ -25,16 +25,16 @@ This is the repo for daily tracking on CISA KEV.
 | --- | --- | --- | --- | --- |
 | CVE-2024-10441 | Synology | DiskStation Manager (DSM) | 2026-11-18 | Known  |
 | CVE-2026-59310 | Broadcom | VMware vCenter | 2026-08-18 | Known  |
+| CVE-2026-72898 | Metabase | Metabase | 2026-08-11 | Known  |
 | CVE-2026-63077 | JetBrains | TeamCity | 2026-08-05 | Known  |
 | CVE-2026-20316 | Cisco | Secure Firewall Management Center (FMC) | 2026-07-29 | Known  |
 | CVE-2026-15410 | SonicWall | SMA1000 Appliances | 2026-07-14 | Known  |
 | CVE-2026-15409 | SonicWall | SMA1000 Appliances | 2026-07-14 | Known  |
-| CVE-2026-45659 | Microsoft | SharePoint Server | 2026-07-01 | Known  |
 
 
 
 > [!NOTE]
-> *Last check:* ***Tue Dec  8 07:49:35 UTC 2026***
+> *Last check:* ***Wed Dec  9 07:00:15 UTC 2026***
 
 
 > [!TIP]
