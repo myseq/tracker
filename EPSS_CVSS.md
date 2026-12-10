@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 4215 Total CVEs)
+### EPSS Priority Report (Top 25 of 4244 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -51,28 +51,41 @@ duplicates the options. tcp_v6_reqsk_destructor() has the same
 migration issue with ipv6_opt, which is only set by CALIPSO. This
 will be addressed in a separate patch.* | 86.66% | 99.74th | 9.8 |
 | CVE-2026-97229 | GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | 76.45% | 99.55th | 10.0 |
-| CVE-2026-93616 | Check Point Multiple Products Path Traversal Vulnerability | 91.61% | 99.81th | 9.8 |
-| CVE-2026-9198 | IBM Langflow Code Injection Vulnerability | 70.88% | 99.41th | 9.8 |
-| CVE-2026-9082 | Drupal Core SQL Injection Vulnerability | 90.77% | 99.80th | 9.8 |
+| CVE-2026-93616 | Check Point Multiple Products Path Traversal Vulnerability | 91.61% | 99.82th | 9.8 |
+| CVE-2026-9198 | IBM Langflow Code Injection Vulnerability | 70.88% | 99.42th | 9.8 |
+| CVE-2026-9082 | Drupal Core SQL Injection Vulnerability | 90.77% | 99.81th | 9.8 |
 | CVE-2026-90436 | Apache Axis Unsafe Reflection Vulnerability | 69.49% | 99.38th | 9.8 |
 | CVE-2026-88772 | Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | 76.57% | 99.55th | 8.1 |
 | CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 79.10% | 99.61th | 9.8 |
 | CVE-2026-87902 | WordPress Core Remote File Inclusion Vulnerability | 95.77% | 99.87th | 8.1 |
 | CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.78th | 9.8 |
 | CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.90th | 10.0 |
-| CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 60.00% | 99.16th | 8.8 |
-| CVE-2026-83549 | n/a | 63.10% | 99.22th | Error |
-| CVE-2026-83548 | n/a | 76.47% | 99.55th | Error |
-| CVE-2026-82329 | n/a | 89.95% | 99.79th | Error |
-| CVE-2026-82078 | n/a | 63.05% | 99.22th | Error |
+| CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 60.00% | 99.17th | 8.8 |
+| CVE-2026-83549 | n/a | 63.10% | 99.23th | Error |
+| CVE-2026-83548 | n/a | 78.75% | 99.60th | Error |
+| CVE-2026-82329 | n/a | 89.95% | 99.80th | Error |
+| CVE-2026-82078 | n/a | 63.05% | 99.23th | Error |
 | CVE-2026-81578 | n/a | 85.28% | 99.72th | Error |
 | CVE-2026-8037 | n/a | 99.61% | 99.95th | Error |
 | CVE-2026-76504 | n/a | 63.99% | 99.25th | Error |
 | CVE-2026-76460 | n/a | 75.98% | 99.54th | Error |
 | CVE-2026-75650 | n/a | 99.59% | 99.95th | Error |
 | CVE-2026-73570 | n/a | 76.62% | 99.55th | Error |
-| CVE-2026-72898 | n/a | 99.09% | 99.93th | Error |
-| CVE-2026-71362 | n/a | 91.68% | 99.81th | Error |
-| CVE-2026-6875 | n/a | 78.46% | 99.59th | Error |
+| CVE-2026-72898 | Metabase SQL Injection Vulnerability | 99.09% | 99.93th | 10.0 |
+| CVE-2026-71362 | Adobe Commerce and Magento Incorrect Authorization Vulnerability  | 91.68% | 99.82th | 9.1 |
+| CVE-2026-6875 | *Description: ServiceNow has addressed a remote code execution vulnerability that was identified in the ServiceNow AI platform. This vulnerability could enable an unauthenticated user, in certain circumstances, to execute code within the ServiceNow platform.
 
-*Last update:* ***2026-12-09*** *(completed in 10.3146s)*
+
+ServiceNow addressed this vulnerability by deploying a security update to hosted instances. Relevant security updates have also been provided to ServiceNow self-hosted customers and partners.
+
+
+
+
+Further, the vulnerability is addressed in the listed patches and family releases, which have been made available to hosted and self-hosted customers, as well as partners. We are not currently aware of exploitation against ServiceNow instances.
+
+
+
+
+We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.* | 78.46% | 99.59th | 0.0 |
+
+*Last update:* ***2026-12-10*** *(completed in 10.4171s)*
