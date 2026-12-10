@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1815)
+## Latest 7 CISA KEV Entries (Total: 1821)
 
 
-*Last update:* ***2026-12-08*** *(added 0 CVE)* 
+*Last update:* ***2026-12-09*** *(added 6 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
+| CVE-2026-131530 | Cisco | Secure Email Gateway | 2026-12-09 | Unknown |
+| CVE-2026-144435 | F5 | AI Guardrails and Red Team | 2026-12-09 | Unknown |
+| CVE-2026-145717 | F5 | BIG-IP APM | 2026-12-09 | Unknown |
+| CVE-2026-142748 | Microsoft | .NET Framework | 2026-12-09 | Unknown |
+| CVE-2026-52910 | Linux | Kernel | 2026-12-09 | Unknown |
+| CVE-2026-23871 | Meta Platforms | WhatsApp | 2026-12-09 | Unknown |
 | CVE-2026-145693 | Microsoft | Exchange Server | 2026-12-07 | Unknown |
-| CVE-2026-80326 | Ping Identity | PingIDM | 2026-12-04 | Unknown |
-| CVE-2026-80325 | Ping Identity | PingIDM | 2026-12-04 | Unknown |
-| CVE-2026-139934 | Microsoft | Azure API Management (APIM) | 2026-12-04 | Unknown |
-| CVE-2026-87887 | Acronis | Acronis Backup | 2026-12-03 | Unknown |
-| CVE-2026-61500 | Rejetto | HTTP File Server (HFS) | 2026-11-30 | Unknown |
-| CVE-2026-125160 | TYPO3 | TYPO3 CMS | 2026-11-30 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Wed Dec  9 07:00:15 UTC 2026***
+> *Last check:* ***Thu Dec 10 10:40:22 UTC 2026***
 
 
 > [!TIP]
