@@ -2,39 +2,39 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1821)
+## Latest 7 CISA KEV Entries (Total: 1825)
 
 
-*Last update:* ***2026-12-09*** *(added 6 CVE)* 
+*Last update:* ***2026-12-10*** *(added 4 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
+| CVE-2026-105519 | Microsoft | Windows | 2026-12-10 | Unknown |
+| CVE-2026-0342 | Palo Alto Networks | PAN-OS | 2026-12-10 | Unknown |
+| CVE-2026-147577 | Fortinet | FortiAnalyzer and FortiManager | 2026-12-10 | Unknown |
+| CVE-2026-136858 | JetBrains | TeamCity | 2026-12-10 | Unknown |
 | CVE-2026-131530 | Cisco | Secure Email Gateway | 2026-12-09 | Unknown |
 | CVE-2026-144435 | F5 | AI Guardrails and Red Team | 2026-12-09 | Unknown |
 | CVE-2026-145717 | F5 | BIG-IP APM | 2026-12-09 | Unknown |
-| CVE-2026-142748 | Microsoft | .NET Framework | 2026-12-09 | Unknown |
-| CVE-2026-52910 | Linux | Kernel | 2026-12-09 | Unknown |
-| CVE-2026-23871 | Meta Platforms | WhatsApp | 2026-12-09 | Unknown |
-| CVE-2026-145693 | Microsoft | Exchange Server | 2026-12-07 | Unknown |
 
 
 **CVE with Known Ransomware:**
  
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
+| CVE-2026-142748 | Microsoft | .NET Framework | 2026-12-09 | Known  |
 | CVE-2024-10441 | Synology | DiskStation Manager (DSM) | 2026-11-18 | Known  |
 | CVE-2026-59310 | Broadcom | VMware vCenter | 2026-08-18 | Known  |
 | CVE-2026-72898 | Metabase | Metabase | 2026-08-11 | Known  |
 | CVE-2026-63077 | JetBrains | TeamCity | 2026-08-05 | Known  |
 | CVE-2026-20316 | Cisco | Secure Firewall Management Center (FMC) | 2026-07-29 | Known  |
 | CVE-2026-15410 | SonicWall | SMA1000 Appliances | 2026-07-14 | Known  |
-| CVE-2026-15409 | SonicWall | SMA1000 Appliances | 2026-07-14 | Known  |
 
 
 
 > [!NOTE]
-> *Last check:* ***Thu Dec 10 10:40:22 UTC 2026***
+> *Last check:* ***Fri Dec 11 11:42:45 UTC 2026***
 
 
 > [!TIP]
