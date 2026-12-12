@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 4254 Total CVEs)
+### EPSS Priority Report (Top 25 of 4261 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -49,30 +49,30 @@ tcp_v4_reqsk_destructor() as well.
 IPv6 is not affected by the first issue, because tcp_v6_syn_recv_sock()
 duplicates the options. tcp_v6_reqsk_destructor() has the same
 migration issue with ipv6_opt, which is only set by CALIPSO. This
-will be addressed in a separate patch.* | 86.66% | 99.74th | 9.8 |
-| CVE-2026-97229 | GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | 76.45% | 99.55th | 10.0 |
-| CVE-2026-93616 | Check Point Multiple Products Path Traversal Vulnerability | 91.61% | 99.82th | 9.8 |
-| CVE-2026-9198 | IBM Langflow Code Injection Vulnerability | 70.88% | 99.42th | 9.8 |
-| CVE-2026-9082 | Drupal Core SQL Injection Vulnerability | 90.77% | 99.81th | 9.8 |
-| CVE-2026-90436 | Apache Axis Unsafe Reflection Vulnerability | 69.49% | 99.38th | 9.8 |
-| CVE-2026-88772 | Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | 76.57% | 99.55th | 8.1 |
-| CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 83.12% | 99.68th | 9.8 |
-| CVE-2026-87902 | WordPress Core Remote File Inclusion Vulnerability | 95.77% | 99.87th | 8.1 |
-| CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.78th | 9.8 |
-| CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.90th | 10.0 |
-| CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 60.00% | 99.17th | 8.8 |
-| CVE-2026-83549 | SonicWall SMA1000 Appliances OS Command Injection Vulnerability | 63.10% | 99.23th | 7.8 |
-| CVE-2026-83548 | SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability | 78.75% | 99.60th | 10.0 |
-| CVE-2026-82329 | JFrog Artifactory Improper Authentication Vulnerability | 89.95% | 99.80th | 9.8 |
-| CVE-2026-82078 | PaperCut NG/MF Unsafe Reflection Vulnerability | 63.05% | 99.23th | 9.1 |
-| CVE-2026-81578 | PaperCut NG/MF Missing Authentication for Critical Function Vulnerability | 85.28% | 99.72th | 9.8 |
+will be addressed in a separate patch.* | 81.64% | 99.67th | 9.8 |
+| CVE-2026-97229 | GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | 73.41% | 99.50th | 10.0 |
+| CVE-2026-93616 | Check Point Multiple Products Path Traversal Vulnerability | 91.61% | 99.83th | 9.8 |
+| CVE-2026-9198 | IBM Langflow Code Injection Vulnerability | 68.05% | 99.37th | 9.8 |
+| CVE-2026-9082 | Drupal Core SQL Injection Vulnerability | 89.41% | 99.80th | 9.8 |
+| CVE-2026-90436 | Apache Axis Unsafe Reflection Vulnerability | 67.95% | 99.37th | 9.8 |
+| CVE-2026-88772 | Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | 76.57% | 99.57th | 8.1 |
+| CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 81.85% | 99.68th | 9.8 |
+| CVE-2026-87902 | WordPress Core Remote File Inclusion Vulnerability | 93.20% | 99.85th | 8.1 |
+| CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.79th | 9.8 |
+| CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 95.49% | 99.88th | 10.0 |
+| CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 55.70% | 99.10th | 8.8 |
+| CVE-2026-83549 | SonicWall SMA1000 Appliances OS Command Injection Vulnerability | 63.10% | 99.26th | 7.8 |
+| CVE-2026-83548 | SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability | 78.75% | 99.62th | 10.0 |
+| CVE-2026-82329 | JFrog Artifactory Improper Authentication Vulnerability | 87.53% | 99.78th | 9.8 |
+| CVE-2026-82078 | PaperCut NG/MF Unsafe Reflection Vulnerability | 63.05% | 99.26th | 9.1 |
+| CVE-2026-81578 | PaperCut NG/MF Missing Authentication for Critical Function Vulnerability | 85.28% | 99.74th | 9.8 |
 | CVE-2026-8037 | Progress LoadMaster Command Injection Vulnerability | 99.79% | 99.96th | 9.6 |
-| CVE-2026-76504 | Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability | 63.99% | 99.25th | 9.8 |
-| CVE-2026-76460 | Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability | 75.98% | 99.54th | 10.0 |
-| CVE-2026-75650 | Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability | 99.59% | 99.95th | 10.0 |
-| CVE-2026-73570 | Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability | 76.62% | 99.56th | 8.9 |
-| CVE-2026-72898 | n/a | 99.09% | 99.93th | Error |
-| CVE-2026-71362 | n/a | 91.68% | 99.82th | Error |
-| CVE-2026-6875 | n/a | 78.46% | 99.59th | Error |
+| CVE-2026-76504 | Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability | 60.83% | 99.21th | 9.8 |
+| CVE-2026-76460 | Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability | 75.98% | 99.56th | 10.0 |
+| CVE-2026-75650 | n/a | 99.59% | 99.95th | Error |
+| CVE-2026-73570 | Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability | 76.62% | 99.57th | 8.9 |
+| CVE-2026-72898 | n/a | 98.65% | 99.93th | Error |
+| CVE-2026-71362 | Adobe Commerce and Magento Incorrect Authorization Vulnerability  | 90.49% | 99.82th | 9.1 |
+| CVE-2026-6875 | n/a | 71.65% | 99.46th | Error |
 
-*Last update:* ***2026-12-11*** *(completed in 9.8508s)*
+*Last update:* ***2026-12-12*** *(completed in 12.0036s)*
