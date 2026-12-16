@@ -75,4 +75,4 @@ will be addressed in a separate patch.* | 86.66% | 99.74th | 9.8 |
 | CVE-2026-71362 | n/a | 91.68% | 99.82th | Error |
 | CVE-2026-6875 | n/a | 78.46% | 99.60th | Error |
 
-*Last update:* ***2026-12-15*** *(completed in 10.3224s)*
+*Last update:* ***2026-12-16*** *(completed in 10.3372s)*
