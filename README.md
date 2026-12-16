@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1826)
+## Latest 7 CISA KEV Entries (Total: 1828)
 
 
-*Last update:* ***2026-12-11*** *(added 1 CVE)* 
+*Last update:* ***2026-12-15*** *(added 2 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
+| CVE-2026-123903 | Broadcom | VMware vCenter Server | 2026-12-15 | Unknown |
+| CVE-2026-142119 | ONLYOFFICE | Workspace | 2026-12-15 | Unknown |
 | CVE-2026-140097 | Vite | Vite | 2026-12-11 | Unknown |
 | CVE-2026-105519 | Microsoft | Windows | 2026-12-10 | Unknown |
 | CVE-2026-0342 | Palo Alto Networks | PAN-OS | 2026-12-10 | Unknown |
 | CVE-2026-147577 | Fortinet | FortiAnalyzer and FortiManager | 2026-12-10 | Unknown |
 | CVE-2026-136858 | JetBrains | TeamCity | 2026-12-10 | Unknown |
-| CVE-2026-131530 | Cisco | Secure Email Gateway | 2026-12-09 | Unknown |
-| CVE-2026-144435 | F5 | AI Guardrails and Red Team | 2026-12-09 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Tue Dec 15 16:09:59 UTC 2026***
+> *Last check:* ***Wed Dec 16 09:55:59 UTC 2026***
 
 
 > [!TIP]
