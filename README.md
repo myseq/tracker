@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1828)
+## Latest 7 CISA KEV Entries (Total: 1850)
 
 
-*Last update:* ***2026-12-15*** *(added 2 CVE)* 
+*Last update:* ***2026-12-16*** *(added 22 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
-| CVE-2026-123903 | Broadcom | VMware vCenter Server | 2026-12-15 | Unknown |
-| CVE-2026-142119 | ONLYOFFICE | Workspace | 2026-12-15 | Unknown |
-| CVE-2026-140097 | Vite | Vite | 2026-12-11 | Unknown |
-| CVE-2026-105519 | Microsoft | Windows | 2026-12-10 | Unknown |
-| CVE-2026-0342 | Palo Alto Networks | PAN-OS | 2026-12-10 | Unknown |
-| CVE-2026-147577 | Fortinet | FortiAnalyzer and FortiManager | 2026-12-10 | Unknown |
-| CVE-2026-136858 | JetBrains | TeamCity | 2026-12-10 | Unknown |
+| CVE-2026-145705 | Microsoft | Windows | 2026-12-16 | Unknown |
+| CVE-2026-131524 | Cisco | Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | 2026-12-16 | Unknown |
+| CVE-2026-142383 | Fortinet | FortiWeb | 2026-12-16 | Unknown |
+| CVE-2022-0342 | Zyxel | Multiple Firewalls | 2026-12-16 | Unknown |
+| CVE-2023-45648 | Apache | Tomcat | 2026-12-16 | Unknown |
+| CVE-2024-37152 | Argo Project | Argo CD | 2026-12-16 | Unknown |
+| CVE-2024-25608 | Liferay | Portal and DXP | 2026-12-16 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Wed Dec 16 09:55:59 UTC 2026***
+> *Last check:* ***Thu Dec 17 02:41:58 UTC 2026***
 
 
 > [!TIP]
