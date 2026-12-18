@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1850)
+## Latest 7 CISA KEV Entries (Total: 1853)
 
 
-*Last update:* ***2026-12-16*** *(added 22 CVE)* 
+*Last update:* ***2026-12-17*** *(added 3 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
+| CVE-2026-133146 | Ping Identity | PingAM | 2026-12-17 | Unknown |
+| CVE-2026-154269 | Drupal | Core | 2026-12-17 | Unknown |
+| CVE-2026-151754 | Barracuda Networks | Email Security Gateway (ESG) | 2026-12-17 | Unknown |
 | CVE-2026-145705 | Microsoft | Windows | 2026-12-16 | Unknown |
 | CVE-2026-131524 | Cisco | Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | 2026-12-16 | Unknown |
 | CVE-2026-142383 | Fortinet | FortiWeb | 2026-12-16 | Unknown |
 | CVE-2022-0342 | Zyxel | Multiple Firewalls | 2026-12-16 | Unknown |
-| CVE-2023-45648 | Apache | Tomcat | 2026-12-16 | Unknown |
-| CVE-2024-37152 | Argo Project | Argo CD | 2026-12-16 | Unknown |
-| CVE-2024-25608 | Liferay | Portal and DXP | 2026-12-16 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Thu Dec 17 02:41:58 UTC 2026***
+> *Last check:* ***Fri Dec 18 01:39:21 UTC 2026***
 
 
 > [!TIP]
