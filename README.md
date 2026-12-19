@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1853)
+## Latest 7 CISA KEV Entries (Total: 1861)
 
 
-*Last update:* ***2026-12-17*** *(added 3 CVE)* 
+*Last update:* ***2026-12-18*** *(added 10 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
-| CVE-2026-133146 | Ping Identity | PingAM | 2026-12-17 | Unknown |
-| CVE-2026-154269 | Drupal | Core | 2026-12-17 | Unknown |
-| CVE-2026-151754 | Barracuda Networks | Email Security Gateway (ESG) | 2026-12-17 | Unknown |
-| CVE-2026-145705 | Microsoft | Windows | 2026-12-16 | Unknown |
-| CVE-2026-131524 | Cisco | Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | 2026-12-16 | Unknown |
-| CVE-2026-142383 | Fortinet | FortiWeb | 2026-12-16 | Unknown |
-| CVE-2022-0342 | Zyxel | Multiple Firewalls | 2026-12-16 | Unknown |
+| CVE-2026-155112 | Mitel | MiCollab | 2026-12-18 | Unknown |
+| CVE-2026-155111 | Mitel | MiCollab | 2026-12-18 | Unknown |
+| CVE-2026-155117 | Mitel | MiCollab | 2026-12-18 | Unknown |
+| CVE-2026-146857 | Mitel | MiCollab | 2026-12-18 | Unknown |
+| CVE-2026-146859 | Mitel | MiCollab | 2026-12-18 | Unknown |
+| CVE-2026-146868 | Mitel | MiCollab and MiVoice | 2026-12-18 | Unknown |
+| CVE-2026-146879 | Mitel | MiCollab | 2026-12-18 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Fri Dec 18 01:39:21 UTC 2026***
+> *Last check:* ***Sat Dec 19 01:31:21 UTC 2026***
 
 
 > [!TIP]
