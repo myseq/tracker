@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Sat Dec 19 01:31:21 UTC 2026***
+> *Last check:* ***Sun Dec 20 01:18:49 UTC 2026***
 
 
 > [!TIP]
