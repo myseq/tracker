@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 4307 Total CVEs)
+### EPSS Priority Report (Top 25 of 4313 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -49,7 +49,7 @@ tcp_v4_reqsk_destructor() as well.
 IPv6 is not affected by the first issue, because tcp_v6_syn_recv_sock()
 duplicates the options. tcp_v6_reqsk_destructor() has the same
 migration issue with ipv6_opt, which is only set by CALIPSO. This
-will be addressed in a separate patch.* | 86.66% | 99.74th | 9.8 |
+will be addressed in a separate patch.* | 85.11% | 99.72th | 9.8 |
 | CVE-2026-97229 | GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | 76.45% | 99.55th | 10.0 |
 | CVE-2026-94127 | F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability | 66.64% | 99.32th | 9.8 |
 | CVE-2026-93616 | Check Point Multiple Products Path Traversal Vulnerability | 91.61% | 99.82th | 9.8 |
@@ -57,11 +57,11 @@ will be addressed in a separate patch.* | 86.66% | 99.74th | 9.8 |
 | CVE-2026-9082 | Drupal Core SQL Injection Vulnerability | 90.77% | 99.81th | 9.8 |
 | CVE-2026-90436 | Apache Axis Unsafe Reflection Vulnerability | 71.86% | 99.45th | 9.8 |
 | CVE-2026-88772 | Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | 76.57% | 99.56th | 8.1 |
-| CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 83.12% | 99.68th | 9.8 |
+| CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 84.13% | 99.70th | 9.8 |
 | CVE-2026-87902 | WordPress Core Remote File Inclusion Vulnerability | 95.77% | 99.87th | 8.1 |
 | CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.78th | 9.8 |
 | CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.90th | 10.0 |
-| CVE-2026-85046 | n/a | 60.00% | 99.17th | Error |
+| CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 60.00% | 99.17th | 8.8 |
 | CVE-2026-83549 | n/a | 63.10% | 99.24th | Error |
 | CVE-2026-83548 | n/a | 78.75% | 99.61th | Error |
 | CVE-2026-82329 | n/a | 89.95% | 99.80th | Error |
@@ -69,10 +69,10 @@ will be addressed in a separate patch.* | 86.66% | 99.74th | 9.8 |
 | CVE-2026-81578 | n/a | 85.28% | 99.72th | Error |
 | CVE-2026-8037 | n/a | 99.79% | 99.96th | Error |
 | CVE-2026-76504 | n/a | 63.99% | 99.26th | Error |
-| CVE-2026-76460 | Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability | 75.98% | 99.54th | 10.0 |
-| CVE-2026-75650 | Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability | 99.59% | 99.95th | 10.0 |
+| CVE-2026-76460 | n/a | 75.98% | 99.54th | Error |
+| CVE-2026-75650 | n/a | 99.59% | 99.95th | Error |
 | CVE-2026-73570 | n/a | 76.62% | 99.56th | Error |
 | CVE-2026-72898 | n/a | 99.27% | 99.94th | Error |
 | CVE-2026-71362 | n/a | 91.68% | 99.82th | Error |
 
-*Last update:* ***2026-12-19*** *(completed in 10.3727s)*
+*Last update:* ***2026-12-20*** *(completed in 10.3521s)*
