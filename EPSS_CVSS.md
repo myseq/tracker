@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 4313 Total CVEs)
+### EPSS Priority Report (Top 25 of 4316 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -61,18 +61,18 @@ will be addressed in a separate patch.* | 85.11% | 99.72th | 9.8 |
 | CVE-2026-87902 | WordPress Core Remote File Inclusion Vulnerability | 95.77% | 99.87th | 8.1 |
 | CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.78th | 9.8 |
 | CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.90th | 10.0 |
-| CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 60.00% | 99.17th | 8.8 |
+| CVE-2026-85046 | n/a | 60.00% | 99.18th | Error |
 | CVE-2026-83549 | n/a | 63.10% | 99.24th | Error |
 | CVE-2026-83548 | n/a | 78.75% | 99.61th | Error |
 | CVE-2026-82329 | n/a | 89.95% | 99.80th | Error |
 | CVE-2026-82078 | n/a | 63.05% | 99.24th | Error |
 | CVE-2026-81578 | n/a | 85.28% | 99.72th | Error |
-| CVE-2026-8037 | n/a | 99.79% | 99.96th | Error |
-| CVE-2026-76504 | n/a | 63.99% | 99.26th | Error |
+| CVE-2026-8037 | Progress LoadMaster Command Injection Vulnerability | 99.79% | 99.96th | 9.6 |
+| CVE-2026-76504 | Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability | 63.99% | 99.26th | 9.8 |
 | CVE-2026-76460 | n/a | 75.98% | 99.54th | Error |
 | CVE-2026-75650 | n/a | 99.59% | 99.95th | Error |
 | CVE-2026-73570 | n/a | 76.62% | 99.56th | Error |
 | CVE-2026-72898 | n/a | 99.27% | 99.94th | Error |
 | CVE-2026-71362 | n/a | 91.68% | 99.82th | Error |
 
-*Last update:* ***2026-12-20*** *(completed in 10.3521s)*
+*Last update:* ***2026-12-21*** *(completed in 10.5727s)*
