@@ -38,12 +38,17 @@ jobs:
 
           # Use jq to get the 7 most recent CVEs by dateAdded
           #jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) | \(.product) | \(.dateAdded) | \(.knownRansomwareCampaignUse) |"' kev.json >> latest_kev.md
-          jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) : \(.product) - \(.dateAdded) | \(.knownRansomwareCampaignUse) |"' kev.json >> latest_kev.md
+          jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) : \(.product) : \(.dateAdded) | \(.knownRansomwareCampaignUse) |"' kev.json >> latest_kev.md
 
           echo -e "\n\n**CVE with Known Ransomware:**\n " >> latest_kev.md
-          echo -e "| CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |" >> latest_kev.md
-          echo -e "| --- | --- | --- | --- | --- |" >> latest_kev.md
-          jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | map(select(.knownRansomwareCampaignUse!="Unknown")) | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) | \(.product) | \(.dateAdded) | \(.knownRansomwareCampaignUse)  |"' kev.json >> latest_kev.md
+
+          #echo -e "| CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |" >> latest_kev.md
+          #echo -e "| --- | --- | --- | --- | --- |" >> latest_kev.md
+          echo -e "| CVE ID | Vendor/Project : Product / Date Added | Ransomware |" >> latest_kev.md
+          echo -e "| --- | --------- | --- |" >> latest_kev.md
+
+          #jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | map(select(.knownRansomwareCampaignUse!="Unknown")) | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) | \(.product) | \(.dateAdded) | \(.knownRansomwareCampaignUse)  |"' kev.json >> latest_kev.md
+          jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | map(select(.knownRansomwareCampaignUse!="Unknown")) | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) : \(.product) : \(.dateAdded) | \(.knownRansomwareCampaignUse)  |"' kev.json >> latest_kev.md
 
           echo -e "\n\n" >> latest_kev.md
           echo -e "> [!NOTE]" >> latest_kev.md
