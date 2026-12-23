@@ -10,31 +10,31 @@ This is the repo for daily tracking on CISA KEV.
 
 | CVE ID | Vendor/Project : Product / Date Added | Ransomware |
 | --- | --------- | --- |
-| CVE-2026-145459 | Apple : iOS and iPadOS - 2026-12-22 | Unknown |
-| CVE-2026-138442 | ServiceNow : ServiceNow AI Platform - 2026-12-22 | Unknown |
-| CVE-2026-155112 | Mitel : MiCollab - 2026-12-18 | Unknown |
-| CVE-2026-155111 | Mitel : MiCollab - 2026-12-18 | Unknown |
-| CVE-2026-155117 | Mitel : MiCollab - 2026-12-18 | Unknown |
-| CVE-2026-146857 | Mitel : MiCollab - 2026-12-18 | Unknown |
-| CVE-2026-146859 | Mitel : MiCollab - 2026-12-18 | Unknown |
+| CVE-2026-145459 | Apple : iOS and iPadOS : 2026-12-22 | Unknown |
+| CVE-2026-138442 | ServiceNow : ServiceNow AI Platform : 2026-12-22 | Unknown |
+| CVE-2026-155112 | Mitel : MiCollab : 2026-12-18 | Unknown |
+| CVE-2026-155111 | Mitel : MiCollab : 2026-12-18 | Unknown |
+| CVE-2026-155117 | Mitel : MiCollab : 2026-12-18 | Unknown |
+| CVE-2026-146857 | Mitel : MiCollab : 2026-12-18 | Unknown |
+| CVE-2026-146859 | Mitel : MiCollab : 2026-12-18 | Unknown |
 
 
 **CVE with Known Ransomware:**
  
-| CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
-| --- | --- | --- | --- | --- |
-| CVE-2026-142748 | Microsoft | .NET Framework | 2026-12-09 | Known  |
-| CVE-2024-10441 | Synology | DiskStation Manager (DSM) | 2026-11-18 | Known  |
-| CVE-2026-59310 | Broadcom | VMware vCenter | 2026-08-18 | Known  |
-| CVE-2026-72898 | Metabase | Metabase | 2026-08-11 | Known  |
-| CVE-2026-63077 | JetBrains | TeamCity | 2026-08-05 | Known  |
-| CVE-2026-20316 | Cisco | Secure Firewall Management Center (FMC) | 2026-07-29 | Known  |
-| CVE-2026-15410 | SonicWall | SMA1000 Appliances | 2026-07-14 | Known  |
+| CVE ID | Vendor/Project : Product / Date Added | Ransomware |
+| --- | --------- | --- |
+| CVE-2026-142748 | Microsoft : .NET Framework : 2026-12-09 | Known  |
+| CVE-2024-10441 | Synology : DiskStation Manager (DSM) : 2026-11-18 | Known  |
+| CVE-2026-59310 | Broadcom : VMware vCenter : 2026-08-18 | Known  |
+| CVE-2026-72898 | Metabase : Metabase : 2026-08-11 | Known  |
+| CVE-2026-63077 | JetBrains : TeamCity : 2026-08-05 | Known  |
+| CVE-2026-20316 | Cisco : Secure Firewall Management Center (FMC) : 2026-07-29 | Known  |
+| CVE-2026-15410 | SonicWall : SMA1000 Appliances : 2026-07-14 | Known  |
 
 
 
 > [!NOTE]
-> *Last check:* ***Wed Dec 23 07:58:15 UTC 2026***
+> *Last check:* ***Wed Dec 23 08:01:12 UTC 2026***
 
 
 > [!TIP]
