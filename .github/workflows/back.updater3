@@ -1,0 +1,101 @@
+name: Update CISA KEV List
+on:
+  workflow_dispatch: # Allows manual trigger
+  schedule:
+    - cron: '33 22 * * *' # Runs daily 
+
+jobs:
+  checking-cisa-kev:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetching CISA KEV
+        run: |
+          # Fetch the official JSON feed
+          curl -s https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json > kev.json
+          
+      - name: Parsing JSON
+        run: |
+          echo -e "# KEV Tracker\n\n" > latest_kev.md
+          echo -e "This is the repo for daily tracking on CISA KEV." >> latest_kev.md
+          #TODAY=$(date +%Y-%m-%d)
+          TODAY=$(date -u)
+          TOTAL=$(jq -r '.count' kev.json)
+          LAST=$(jq -r '.catalogVersion' kev.json | sed 's/\./-/g')
+          LCOUNT=$(jq --arg date "$LAST" '[.vulnerabilities[] | select(.dateAdded == $date)] | length' kev.json)
+
+          # Create the Markdown table header
+          echo -e "## Latest 7 CISA KEV Entries (Total: $TOTAL)\n\n" >> latest_kev.md
+          echo -e "*Last update:* ***$LAST*** *(added $LCOUNT CVE)* \n\n" >> latest_kev.md
+          echo -e "| CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |" >> latest_kev.md
+          echo -e "| --- | --- | --- | --- | --- |" >> latest_kev.md
+
+          # Use jq to get the 7 most recent CVEs by dateAdded
+          #jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) | \(.product) | \(.dateAdded) | \(.knownRansomwareCampaignUse) |"' kev.json >> latest_kev.md
+          jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) | \(.product) | \(.dateAdded) | \(.knownRansomwareCampaignUse) |"' kev.json >> latest_kev.md
+
+          echo -e "\n\n**CVE with Known Ransomware:**\n " >> latest_kev.md
+          echo -e "| CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |" >> latest_kev.md
+          echo -e "| --- | --- | --- | --- | --- |" >> latest_kev.md
+          jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | map(select(.knownRansomwareCampaignUse!="Unknown")) | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) | \(.product) | \(.dateAdded) | \(.knownRansomwareCampaignUse)  |"' kev.json >> latest_kev.md
+
+          echo -e "\n\n" >> latest_kev.md
+          echo -e "> [!NOTE]" >> latest_kev.md
+          echo -e "> *Last check:* ***$TODAY***\n\n" >> latest_kev.md
+          echo -e "> [!TIP]" >> latest_kev.md
+          echo -e "> Use [SARA](https://sara-open.sirp.io/), an autonomous SOC, to learn more about the CVE.\n\n" >> latest_kev.md
+
+          #echo -e "For the complete list, check at [CVE Find](https://www.cvefind.com/en/cve-find-cisa-kev.html)" >> latest_kev.md 
+          #echo -e "or refer to [CISA KEV](https://cisa.gov/kev)" >> latest_kev.md
+          echo -e "For the complete catalog, check at [CISA KEV](https://cisa.gov/kev)" >> latest_kev.md
+          echo -e "or check for KEV/CVSS/EPSS at [CVE Find](https://www.cvefind.com/en/cve-find-cisa-kev.html)" >> latest_kev.md
+          echo -e "\n## Links\n" >> latest_kev.md
+          echo -e " - CISA [KEV](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json) (JSON)" >> latest_kev.md
+
+          echo -e "Last check: $TODAY" >> $GITHUB_STEP_SUMMARY
+          echo -e "Last update: $LAST ($LCOUNT added)" >> $GITHUB_STEP_SUMMARY
+
+      - name: Update README
+        run: |
+          # Update latest content into README.md 
+          mv latest_kev.md README.md
+
+      - name: Commit and Push
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add .
+          #git commit -m "Updated with latest CISA KEV entries."  || exit 0
+          timestamp=$(date -u)
+          git commit -m "Updated: ${timestamp}" || echo "No changes to commit"
+          git push
+
+      - name: Count and Publish Daily CVEs
+        run: |
+          TODAY=$(date +'%Y-%m-%d')
+          COUNT=$(jq --arg date "$TODAY" '[.vulnerabilities[] | select(.dateAdded == $date)] | length' kev.json)
+          
+          if [ "$COUNT" -gt 0 ]; then
+            # Format message for pluralization
+            if [ "$COUNT" -eq 1 ]; then
+              MESSAGE="⚠️ **$COUNT CVE was added today ($TODAY)!** Review immediate patching requirements."
+            else
+              MESSAGE="⚠️ **$COUNT CVEs were added today ($TODAY)!** Review immediate patching requirements."
+            fi
+            
+            # Post to Summary and fail the build
+            echo "### 🛑 High Alert: New Exploited Vulnerabilities" >> $GITHUB_STEP_SUMMARY
+            echo "$MESSAGE" >> $GITHUB_STEP_SUMMARY
+            echo "::error title=New KEV Detected::Found $COUNT new vulnerabilities added today."
+            exit 1
+          else
+            # Keep it green if nothing is found
+            echo "### ✅ Daily KEV Update" >> $GITHUB_STEP_SUMMARY
+            echo "No new CVEs were added today ($TODAY)." >> $GITHUB_STEP_SUMMARY
+          fi
+

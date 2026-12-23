@@ -32,12 +32,13 @@ jobs:
           # Create the Markdown table header
           echo -e "## Latest 7 CISA KEV Entries (Total: $TOTAL)\n\n" >> latest_kev.md
           echo -e "*Last update:* ***$LAST*** *(added $LCOUNT CVE)* \n\n" >> latest_kev.md
-          echo -e "| CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |" >> latest_kev.md
-          echo -e "| --- | --- | --- | --- | --- |" >> latest_kev.md
+          echo -e "| CVE ID | Vendor/Project : Product / Date Added | Ransomware |" >> latest_kev.md
+          #echo -e "| --- | --- | --- | --- | --- |" >> latest_kev.md
+          echo -e "| --- | --------- | --- |" >> latest_kev.md
 
           # Use jq to get the 7 most recent CVEs by dateAdded
           #jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) | \(.product) | \(.dateAdded) | \(.knownRansomwareCampaignUse) |"' kev.json >> latest_kev.md
-          jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) | \(.product) | \(.dateAdded) | \(.knownRansomwareCampaignUse) |"' kev.json >> latest_kev.md
+          jq -r '.vulnerabilities | sort_by(.dateAdded) | reverse | .[0:7] | .[] | "| \(.cveID) | \(.vendorProject) : \(.product) - \(.dateAdded) | \(.knownRansomwareCampaignUse) |"' kev.json >> latest_kev.md
 
           echo -e "\n\n**CVE with Known Ransomware:**\n " >> latest_kev.md
           echo -e "| CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |" >> latest_kev.md
@@ -50,8 +51,6 @@ jobs:
           echo -e "> [!TIP]" >> latest_kev.md
           echo -e "> Use [SARA](https://sara-open.sirp.io/), an autonomous SOC, to learn more about the CVE.\n\n" >> latest_kev.md
 
-          #echo -e "For the complete list, check at [CVE Find](https://www.cvefind.com/en/cve-find-cisa-kev.html)" >> latest_kev.md 
-          #echo -e "or refer to [CISA KEV](https://cisa.gov/kev)" >> latest_kev.md
           echo -e "For the complete catalog, check at [CISA KEV](https://cisa.gov/kev)" >> latest_kev.md
           echo -e "or check for KEV/CVSS/EPSS at [CVE Find](https://www.cvefind.com/en/cve-find-cisa-kev.html)" >> latest_kev.md
           echo -e "\n## Links\n" >> latest_kev.md
