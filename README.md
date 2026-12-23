@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1861)
+## Latest 7 CISA KEV Entries (Total: 1863)
 
 
-*Last update:* ***2026-12-18*** *(added 10 CVE)* 
+*Last update:* ***2026-12-22*** *(added 2 CVE)* 
 
 
 | CVE ID | Vendor/Project | Product | Date Added | Known Ransomware |
 | --- | --- | --- | --- | --- |
+| CVE-2026-145459 | Apple | iOS and iPadOS | 2026-12-22 | Unknown |
+| CVE-2026-138442 | ServiceNow | ServiceNow AI Platform | 2026-12-22 | Unknown |
 | CVE-2026-155112 | Mitel | MiCollab | 2026-12-18 | Unknown |
 | CVE-2026-155111 | Mitel | MiCollab | 2026-12-18 | Unknown |
 | CVE-2026-155117 | Mitel | MiCollab | 2026-12-18 | Unknown |
 | CVE-2026-146857 | Mitel | MiCollab | 2026-12-18 | Unknown |
 | CVE-2026-146859 | Mitel | MiCollab | 2026-12-18 | Unknown |
-| CVE-2026-146868 | Mitel | MiCollab and MiVoice | 2026-12-18 | Unknown |
-| CVE-2026-146879 | Mitel | MiCollab | 2026-12-18 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Tue Dec 22 03:27:29 UTC 2026***
+> *Last check:* ***Wed Dec 23 02:46:08 UTC 2026***
 
 
 > [!TIP]
