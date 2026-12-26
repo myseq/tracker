@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 4345 Total CVEs)
+### EPSS Priority Report (Top 25 of 4348 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -62,10 +62,10 @@ will be addressed in a separate patch.* | 85.11% | 99.72th | 9.8 |
 | CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.78th | 9.8 |
 | CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.90th | 10.0 |
 | CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 60.00% | 99.18th | 8.8 |
-| CVE-2026-83549 | n/a | 63.10% | 99.24th | Error |
+| CVE-2026-83549 | SonicWall SMA1000 Appliances OS Command Injection Vulnerability | 63.10% | 99.24th | 7.8 |
 | CVE-2026-83548 | n/a | 78.75% | 99.61th | Error |
 | CVE-2026-82329 | n/a | 89.95% | 99.80th | Error |
-| CVE-2026-82078 | PaperCut NG/MF Unsafe Reflection Vulnerability | 63.05% | 99.24th | 9.1 |
+| CVE-2026-82078 | n/a | 63.05% | 99.24th | Error |
 | CVE-2026-81578 | n/a | 85.28% | 99.72th | Error |
 | CVE-2026-8037 | n/a | 99.79% | 99.96th | Error |
 | CVE-2026-76504 | n/a | 63.99% | 99.26th | Error |
@@ -75,4 +75,4 @@ will be addressed in a separate patch.* | 85.11% | 99.72th | 9.8 |
 | CVE-2026-72898 | n/a | 99.27% | 99.94th | Error |
 | CVE-2026-71362 | n/a | 91.68% | 99.82th | Error |
 
-*Last update:* ***2026-12-25*** *(completed in 15.2984s)*
+*Last update:* ***2026-12-26*** *(completed in 10.0890s)*
