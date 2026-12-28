@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 4350 Total CVEs)
+### EPSS Priority Report (Top 25 of 4353 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -61,8 +61,8 @@ will be addressed in a separate patch.* | 84.80% | 99.72th | 9.8 |
 | CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 83.12% | 99.69th | 9.8 |
 | CVE-2026-87902 | WordPress Core Remote File Inclusion Vulnerability | 95.77% | 99.87th | 8.1 |
 | CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.78th | 9.8 |
-| CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.90th | 10.0 |
-| CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 65.39% | 99.30th | 8.8 |
+| CVE-2026-85706 | n/a | 97.36% | 99.90th | Error |
+| CVE-2026-85046 | n/a | 65.39% | 99.30th | Error |
 | CVE-2026-83549 | n/a | 70.34% | 99.41th | Error |
 | CVE-2026-83548 | n/a | 81.10% | 99.65th | Error |
 | CVE-2026-82329 | n/a | 91.96% | 99.82th | Error |
@@ -75,4 +75,4 @@ will be addressed in a separate patch.* | 84.80% | 99.72th | 9.8 |
 | CVE-2026-73570 | n/a | 76.70% | 99.56th | Error |
 | CVE-2026-72898 | n/a | 99.49% | 99.94th | Error |
 
-*Last update:* ***2026-12-27*** *(completed in 10.9215s)*
+*Last update:* ***2026-12-28*** *(completed in 10.2995s)*
