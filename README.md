@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1867)
+## Latest 7 CISA KEV Entries (Total: 1870)
 
 
-*Last update:* ***2026-12-23*** *(added 4 CVE)* 
+*Last update:* ***2026-12-28*** *(added 3 CVE)* 
 
 
 | CVE ID | Vendor/Project : Product / Date Added | Ransomware |
 | --- | --------- | --- |
+| CVE-2026-155261 | Rocket Software : Rocket Terminal Emulator : 2026-12-28 | Unknown |
+| CVE-2026-139968 | Six Apart : Movable Type : 2026-12-28 | Unknown |
+| CVE-2026-152654 | SonicWall : SMA1000 Appliances : 2026-12-28 | Unknown |
 | CVE-2026-144980 | Six Apart : Movable Type : 2026-12-23 | Unknown |
 | CVE-2026-125615 | Six Apart : Movable Type : 2026-12-23 | Unknown |
 | CVE-2026-156441 | Quantum : CatDV : 2026-12-23 | Unknown |
 | CVE-2026-156442 | Quantum : CatDV : 2026-12-23 | Unknown |
-| CVE-2026-145459 | Apple : iOS and iPadOS : 2026-12-22 | Unknown |
-| CVE-2026-138442 | ServiceNow : ServiceNow AI Platform : 2026-12-22 | Unknown |
-| CVE-2026-155112 | Mitel : MiCollab : 2026-12-18 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Mon Dec 28 02:17:19 UTC 2026***
+> *Last check:* ***Tue Dec 29 04:20:58 UTC 2026***
 
 
 > [!TIP]
