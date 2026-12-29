@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 4353 Total CVEs)
+### EPSS Priority Report (Top 25 of 4357 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -75,4 +75,4 @@ will be addressed in a separate patch.* | 84.80% | 99.72th | 9.8 |
 | CVE-2026-73570 | n/a | 76.70% | 99.56th | Error |
 | CVE-2026-72898 | n/a | 99.49% | 99.94th | Error |
 
-*Last update:* ***2026-12-28*** *(completed in 10.2995s)*
+*Last update:* ***2026-12-29*** *(completed in 9.7866s)*
