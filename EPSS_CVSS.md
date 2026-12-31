@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 4362 Total CVEs)
+### EPSS Priority Report (Top 25 of 4371 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -56,23 +56,23 @@ will be addressed in a separate patch.* | 84.80% | 99.72th | 9.8 |
 | CVE-2026-9198 | IBM Langflow Code Injection Vulnerability | 70.88% | 99.43th | 9.8 |
 | CVE-2026-9082 | Drupal Core SQL Injection Vulnerability | 90.77% | 99.81th | 9.8 |
 | CVE-2026-90817 | Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability | 52.50% | 99.02th | 9.8 |
-| CVE-2026-90436 | Apache Axis Unsafe Reflection Vulnerability | 99.48% | 99.94th | 9.8 |
+| CVE-2026-90436 | Apache Axis Unsafe Reflection Vulnerability | 99.69% | 99.95th | 9.8 |
 | CVE-2026-88772 | Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | 80.80% | 99.64th | 8.1 |
 | CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 83.12% | 99.69th | 9.8 |
 | CVE-2026-87902 | WordPress Core Remote File Inclusion Vulnerability | 95.77% | 99.87th | 8.1 |
 | CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.78th | 9.8 |
 | CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.90th | 10.0 |
 | CVE-2026-85046 | Google Chromium V8 Type Confusion Vulnerability | 65.39% | 99.30th | 8.8 |
-| CVE-2026-83549 | n/a | 70.34% | 99.41th | Error |
-| CVE-2026-83548 | n/a | 81.10% | 99.65th | Error |
-| CVE-2026-82329 | n/a | 91.96% | 99.82th | Error |
-| CVE-2026-82078 | n/a | 61.02% | 99.20th | Error |
-| CVE-2026-81578 | n/a | 84.42% | 99.71th | Error |
-| CVE-2026-8037 | n/a | 99.79% | 99.96th | Error |
-| CVE-2026-76504 | n/a | 63.99% | 99.26th | Error |
-| CVE-2026-76460 | n/a | 78.69% | 99.60th | Error |
+| CVE-2026-83549 | SonicWall SMA1000 Appliances OS Command Injection Vulnerability | 70.34% | 99.41th | 7.8 |
+| CVE-2026-83548 | SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability | 81.10% | 99.65th | 10.0 |
+| CVE-2026-82329 | JFrog Artifactory Improper Authentication Vulnerability | 91.96% | 99.82th | 9.8 |
+| CVE-2026-82078 | PaperCut NG/MF Unsafe Reflection Vulnerability | 61.02% | 99.20th | 9.1 |
+| CVE-2026-81578 | PaperCut NG/MF Missing Authentication for Critical Function Vulnerability | 84.42% | 99.71th | 9.8 |
+| CVE-2026-8037 | Progress LoadMaster Command Injection Vulnerability | 99.79% | 99.96th | 9.6 |
+| CVE-2026-76504 | Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability | 63.99% | 99.27th | 9.8 |
+| CVE-2026-76460 | Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability | 78.69% | 99.61th | 10.0 |
 | CVE-2026-75650 | n/a | 99.63% | 99.95th | Error |
 | CVE-2026-73570 | n/a | 76.70% | 99.56th | Error |
 | CVE-2026-72898 | n/a | 99.59% | 99.95th | Error |
 
-*Last update:* ***2026-12-30*** *(completed in 11.4991s)*
+*Last update:* ***2026-12-31*** *(completed in 11.2455s)*
