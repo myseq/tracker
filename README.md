@@ -2,21 +2,21 @@
 
 
 This is the repo for daily tracking on CISA KEV.
-## Latest 7 CISA KEV Entries (Total: 1882)
+## Latest 7 CISA KEV Entries (Total: 1883)
 
 
-*Last update:* ***2026-12-30*** *(added 8 CVE)* 
+*Last update:* ***2026-12-31*** *(added 1 CVE)* 
 
 
 | CVE ID | Vendor/Project : Product / Date Added | Ransomware |
 | --- | --------- | --- |
+| CVE-2026-160777 | Halo Service Solutions : HaloPSA : 2026-12-31 | Unknown |
 | CVE-2026-160619 | PaperCut : MF : 2026-12-30 | Unknown |
 | CVE-2026-160618 | PaperCut : NG/MF : 2026-12-30 | Unknown |
 | CVE-2026-160616 | PaperCut : PaperCut NG/MF : 2026-12-30 | Unknown |
 | CVE-2026-94182 | PaperCut : PaperCut NG/MF : 2026-12-30 | Unknown |
 | CVE-2026-107101 | Trellix : Trellix HX Console : 2026-12-30 | Unknown |
 | CVE-2026-13403 | Trellix : Trellix HX Console : 2026-12-30 | Unknown |
-| CVE-2026-149566 | Broadcom : VMware vCenter : 2026-12-30 | Unknown |
 
 
 **CVE with Known Ransomware:**
@@ -34,7 +34,7 @@ This is the repo for daily tracking on CISA KEV.
 
 
 > [!NOTE]
-> *Last check:* ***Thu Dec 31 02:56:50 UTC 2026***
+> *Last check:* ***Fri Jan  1 03:02:39 UTC 2027***
 
 
 > [!TIP]
