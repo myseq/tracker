@@ -2,7 +2,7 @@
 
 This shows the top-25 vulnerabilities that have more than 50.00% chance of being exploited in the next 30 days.
 
-### EPSS Priority Report (Top 25 of 4375 Total CVEs)
+### EPSS Priority Report (Top 25 of 4380 Total CVEs)
 
 | CVE | Vulnerability | Percentage (Probability) | Percentile | CVSS Score |
 | :-- | :------------ | :----------------------: | ---------: | :--------: |
@@ -51,17 +51,17 @@ duplicates the options. tcp_v6_reqsk_destructor() has the same
 migration issue with ipv6_opt, which is only set by CALIPSO. This
 will be addressed in a separate patch.* | 84.80% | 99.72th | 9.8 |
 | CVE-2026-97229 | GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | 76.45% | 99.56th | 10.0 |
-| CVE-2026-94127 | F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability | 64.64% | 99.28th | 9.8 |
+| CVE-2026-94127 | F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability | 66.64% | 99.33th | 9.8 |
 | CVE-2026-93616 | Check Point Multiple Products Path Traversal Vulnerability | 91.61% | 99.82th | 9.8 |
 | CVE-2026-9198 | IBM Langflow Code Injection Vulnerability | 70.88% | 99.43th | 9.8 |
 | CVE-2026-9082 | Drupal Core SQL Injection Vulnerability | 90.77% | 99.81th | 9.8 |
 | CVE-2026-90817 | Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability | 52.50% | 99.02th | 9.8 |
 | CVE-2026-90436 | Apache Axis Unsafe Reflection Vulnerability | 99.69% | 99.95th | 9.8 |
 | CVE-2026-88772 | Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | 80.80% | 99.64th | 8.1 |
-| CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 83.12% | 99.69th | 9.8 |
+| CVE-2026-88771 | Citrix NetScaler Improper Input Validation Vulnerability | 84.13% | 99.70th | 9.8 |
 | CVE-2026-87902 | WordPress Core Remote File Inclusion Vulnerability | 95.77% | 99.87th | 8.1 |
 | CVE-2026-86060 | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | 88.70% | 99.78th | 9.8 |
-| CVE-2026-85706 | n/a | 97.36% | 99.90th | Error |
+| CVE-2026-85706 | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | 97.36% | 99.90th | 10.0 |
 | CVE-2026-85046 | n/a | 65.39% | 99.30th | Error |
 | CVE-2026-83549 | n/a | 70.34% | 99.42th | Error |
 | CVE-2026-83548 | n/a | 81.10% | 99.65th | Error |
@@ -75,4 +75,4 @@ will be addressed in a separate patch.* | 84.80% | 99.72th | 9.8 |
 | CVE-2026-73570 | n/a | 76.70% | 99.56th | Error |
 | CVE-2026-72898 | n/a | 99.59% | 99.95th | Error |
 
-*Last update:* ***2027-01-01*** *(completed in 18.5938s)*
+*Last update:* ***2027-01-02*** *(completed in 10.6427s)*
